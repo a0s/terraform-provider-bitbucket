@@ -23,11 +23,10 @@ data "bitbucket_user" "reviewer" {
 
 The following arguments are supported:
 
-* `username` - (Required)  the username
-  have write access to.
+* `username` - (Required) the username of the user to query.
 
 ## Exports
 
-* `uuid` the uuid that bitbucket users to connect a user to various objects
-* `display_name` the display name that the user wants to use for GDPR
-* `nickname` typically the username but not always true.
+* `uuid` - the uuid that bitbucket users to connect a user to various objects
+* `display_name` - the display name that the user wants to use for GDPR
+* `nickname` - Account name defined by the owner. Note that "nickname" cannot be used in place of "username" in URLs and queries, as "nickname" is not guaranteed to be unique.
